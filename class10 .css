@@ -1,0 +1,92 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI',sans-serif;
+    background: linear-gradient(red,orange,yellow,green,blue,purple);
+    color:black;
+    padding-bottom: 225px;
+}
+h1{
+color: red;
+text-align: center;
+    padding: 35px;
+    background-color: rgb(255, 77, 0);
+    color: black;
+}
+    
+
+    
+
+
+.plants{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+    padding: 20px;
+}
+.nature{
+    width: 220px;
+    height: 160px;
+    position: relative;
+    border-radius: 50% 50% 50%  50%;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0,5);
+    transition:opacity 0.6s ease;
+    text-align:center;
+    font-weight: bold;
+
+}
+.nature img{
+    width: 80%;
+    height: 80%;
+    object-fit:cover;
+    opacity: 0.90;
+    transition: opacity  0.6s ease;
+
+}
+.nature:hover img{
+    opacity: 0.4;
+}
+.label{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    text-shadow: 1px 1px 6px black;
+    font-size:1.1rem;
+}
+.nature:hover .label {
+    opacity: 1;
+}
+.nature-relative{
+    position: relative;
+}
+.nature-absoulute .label{
+    position: absolute;
+    top:12px;
+    right:12px;
+}
+.nature-sticky{
+    position:sticky;
+    top:0;
+    z-index: 1;
+    border:3px black;
+}
+.nature-fixed{
+    position:fixed;
+    bottom:35px;
+    right:35px;
+    z-index: 1000;
+    width: 180px;
+     height: 130px;
+     border: 2px solid white;
+
+}
+.fixed-nature img{
+    opacity: 0.6;
+}
+.fixed-nature:hover img{
+        opacity: 1;
+}
